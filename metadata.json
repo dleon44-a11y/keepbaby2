@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Baby Care - Health Manager",
+  "description": "Aplicación para gestionar citas médicas, exámenes y vacunas del bebé con almacenamiento local y notificaciones.",
+  "requestFramePermissions": [
+    "geolocation",
+    "notifications"
+  ]
+}

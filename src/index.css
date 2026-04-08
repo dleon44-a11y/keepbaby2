@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  
+  --color-event-medico: #E57373;
+  --color-event-examen: #64B5F6;
+  --color-event-vacuna: #FFF176;
+  --color-event-otro: #81C784;
+}
+
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --primary: #3b82f6;
+  --secondary: #64748b;
+  --accent: #f59e0b;
+}
+
+.theme-minimalist {
+  --bg: #f8fafc;
+  --fg: #0f172a;
+  --primary: #334155;
+  --secondary: #94a3b8;
+  --accent: #cbd5e1;
+}
+
+.theme-pastel {
+  --bg: #fff5f5;
+  --fg: #4a5568;
+  --primary: #fbcfe8;
+  --secondary: #e9d5ff;
+  --accent: #fef3c7;
+}
+
+.theme-primary {
+  --bg: #ffffff;
+  --fg: #000000;
+  --primary: #2563eb;
+  --secondary: #dc2626;
+  --accent: #16a34a;
+}
+
+body {
+  @apply bg-background text-foreground transition-colors duration-300;
+}
+
